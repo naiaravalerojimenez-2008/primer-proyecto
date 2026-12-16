@@ -1,0 +1,36 @@
+
+body{
+    background-image: url(./../assets/imagenes/imagenFondo.png);
+    background-color: #9B603E;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    height: 600px;
+    
+}
+.tablaImg {
+    text-align: center;
+    margin: 80px auto;
+    width: 100%;
+}
+
+.tituloimg {
+    width: 450px;
+    height: auto;
+}
+.boton {
+    text-align: center;
+    margin-top: 80px;
+}
+
+
+.botonAcceso {
+    background-color: rgb(245, 202, 186);
+    border: 5px solid #E89B4A;
+    padding: 12px 25px;
+    font-size: 35px;
+    text-decoration: none;
+    color: #9B603E;
+}
